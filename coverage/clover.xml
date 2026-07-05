@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1782993915499" clover="3.2.0">
+  <project timestamp="1782993915499" name="All files">
+    <metrics statements="43" coveredstatements="40" conditionals="2" coveredconditionals="1" methods="19" coveredmethods="16" elements="64" coveredelements="57" complexity="0" loc="43" ncloc="43" packages="8" files="13" classes="13"/>
+    <package name="components.audit">
+      <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+      <file name="AuditStatusChip.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\audit\AuditStatusChip.jsx">
+        <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="27" count="1" type="stmt"/>
+        <line num="28" count="3" type="stmt"/>
+        <line num="31" count="12" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.compliance">
+      <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="ComplianceStatusChip.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\compliance\ComplianceStatusChip.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.layout">
+      <metrics statements="15" coveredstatements="14" conditionals="2" coveredconditionals="1" methods="7" coveredmethods="6"/>
+      <file name="Footer.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\layout\Footer.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="4" count="1" type="stmt"/>
+      </file>
+      <file name="Header.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\layout\Header.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="18" count="1" type="stmt"/>
+        <line num="19" count="1" type="stmt"/>
+      </file>
+      <file name="NotificationMenu.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\layout\NotificationMenu.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+      </file>
+      <file name="ThemeSwitcher.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\layout\ThemeSwitcher.jsx">
+        <metrics statements="6" coveredstatements="5" conditionals="2" coveredconditionals="1" methods="3" coveredmethods="2"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="12" count="2" type="stmt"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="19" count="0" type="stmt"/>
+      </file>
+      <file name="UserProfileMenu.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\layout\UserProfileMenu.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="4" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.procurement">
+      <metrics statements="7" coveredstatements="6" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="3"/>
+      <file name="ProcurementToolbar.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\procurement\ProcurementToolbar.jsx">
+        <metrics statements="4" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="2"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="18" count="2" type="stmt"/>
+        <line num="33" count="6" type="stmt"/>
+        <line num="44" count="0" type="stmt"/>
+      </file>
+      <file name="StatusChip.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\procurement\StatusChip.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="4" count="4" type="stmt"/>
+        <line num="10" count="4" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.reports">
+      <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="ReportStatusChip.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\reports\ReportStatusChip.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.risk">
+      <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="RiskStatusChip.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\risk\RiskStatusChip.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.vendors">
+      <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="VendorStatusChip.jsx" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\components\vendors\VendorStatusChip.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="features.settings">
+      <metrics statements="5" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="1"/>
+      <file name="settingsSlice.js" path="C:\Users\YOGESH\OneDrive\Desktop\e-grcp\e-grcp\src\features\settings\settingsSlice.js">
+        <metrics statements="5" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="1"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="13" count="3" type="stmt"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="25" count="2" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
