@@ -7,24 +7,19 @@ import ProtectedRoute from "../components/auth/ProtectedRoute";
 
 
 const Login = lazy(() => import("../pages/Auth/Login"));
-
 const ForgotPassword = lazy(() =>
   import("../pages/Auth/ForgotPassword")
 );
-
 const ResetPassword = lazy(() =>
   import("../pages/Auth/ResetPassword")
 );
-
 const SessionExpired = lazy(() =>
   import("../pages/Auth/SessionExpired")
 );
 
-
 const Dashboard = lazy(() =>
   import("../pages/Dashboard/Dashboard")
 );
-
 
 const Procurement = lazy(() =>
   import("../pages/Procurement/Procurement")
@@ -35,6 +30,7 @@ const ProcurementDetails = lazy(() =>
 );
 
 
+
 const Vendors = lazy(() =>
   import("../pages/Vendors/Vendors")
 );
@@ -42,7 +38,6 @@ const Vendors = lazy(() =>
 const VendorProfile = lazy(() =>
   import("../pages/Vendors/VendorProfile")
 );
-
 
 const Risk = lazy(() =>
   import("../pages/Risk/Risk")
@@ -52,7 +47,6 @@ const RiskDetails = lazy(() =>
   import("../pages/Risk/RiskDetails")
 );
 
-
 const Compliance = lazy(() =>
   import("../pages/Compliance/Compliance")
 );
@@ -60,7 +54,6 @@ const Compliance = lazy(() =>
 const ComplianceDetails = lazy(() =>
   import("../pages/Compliance/ComplianceDetails")
 );
-
 
 const Audit = lazy(() =>
   import("../pages/Audit/Audit")
@@ -70,11 +63,9 @@ const AuditDetails = lazy(() =>
   import("../pages/Audit/AuditDetails")
 );
 
-
 const Approval = lazy(() =>
   import("../pages/Approval/Approval")
 );
-
 
 const Reports = lazy(() =>
   import("../pages/Reports/Reports")
@@ -84,10 +75,10 @@ const ReportDetails = lazy(() =>
   import("../pages/Reports/ReportDetails")
 );
 
-
 const Settings = lazy(() =>
   import("../pages/Settings/Settings")
 );
+
 
 const Notifications = lazy(() =>
   import("../pages/Notifications/Notifications")
@@ -97,6 +88,9 @@ const NotFound = lazy(() =>
   import("../pages/NotFound/NotFound")
 );
 
+const NewProcurement = lazy(() =>
+  import("../pages/Procurement/NewProcurement")
+);
 
 const AppRoutes = () => {
   return (
@@ -117,9 +111,16 @@ const AppRoutes = () => {
 
 
           <Route element={<AuthLayout />}>
-            <Route path="/" element={<Login />} />
 
-            <Route path="/login" element={<Login />} />
+            <Route
+              path="/"
+              element={<Login />}
+            />
+
+            <Route
+              path="/login"
+              element={<Login />}
+            />
 
             <Route
               path="/forgot-password"
@@ -135,6 +136,7 @@ const AppRoutes = () => {
               path="/session-expired"
               element={<SessionExpired />}
             />
+
           </Route>
 
 
@@ -145,6 +147,7 @@ const AppRoutes = () => {
               </ProtectedRoute>
             }
           >
+
 
             <Route
               path="/dashboard"
@@ -158,10 +161,18 @@ const AppRoutes = () => {
             />
 
             <Route
+              path="/procurement/new"
+              element={<NewProcurement />}
+            />
+
+            <Route
               path="/procurement/:id"
               element={<ProcurementDetails />}
             />
-
+   <Route
+    path="/procurement/new"
+    element={<NewProcurement />}
+/>
 
             <Route
               path="/vendors"
@@ -195,7 +206,6 @@ const AppRoutes = () => {
               element={<ComplianceDetails />}
             />
 
-           
 
             <Route
               path="/audit"
@@ -207,19 +217,18 @@ const AppRoutes = () => {
               element={<AuditDetails />}
             />
 
-            
 
             <Route
               path="/approval"
               element={<Approval />}
             />
 
-            <Route
-  path="/notifications"
-  element={<Notifications />}
-/>
 
-            
+            <Route
+              path="/notifications"
+              element={<Notifications />}
+            />
+
 
             <Route
               path="/reports"
@@ -231,12 +240,12 @@ const AppRoutes = () => {
               element={<ReportDetails />}
             />
 
-            {/* Settings */}
 
             <Route
               path="/settings"
               element={<Settings />}
             />
+
           </Route>
 
 
@@ -244,6 +253,7 @@ const AppRoutes = () => {
             path="*"
             element={<NotFound />}
           />
+
         </Routes>
       </Suspense>
     </BrowserRouter>

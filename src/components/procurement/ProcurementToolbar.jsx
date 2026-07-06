@@ -2,10 +2,10 @@ import {
   Box,
   Button,
   MenuItem,
-  TextField
+  TextField,
 } from "@mui/material";
 
-import FileDownloadIcon from "@mui/icons-material/FileDownload";
+import AddIcon from "@mui/icons-material/Add";
 
 const ProcurementToolbar = ({
   search,
@@ -13,59 +13,71 @@ const ProcurementToolbar = ({
   filter,
   onFilter,
   onExportCSV,
-  onExportExcel
+  onExportExcel,
+  onNewRequest,
 }) => {
   return (
     <Box
       sx={{
         display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
         gap: 2,
         mb: 3,
-        flexWrap: "wrap"
+        alignItems: "center",
+        flexWrap: "wrap",
       }}
     >
       <TextField
-        label="Search"
-        placeholder="Search procurement..."
+        placeholder="Search"
         value={search}
-        onChange={(event) => onSearch(event.target.value)}
-        sx={{
-          flex: 1,
-          minWidth: 300
-        }}
+        onChange={(e) =>
+          onSearch(e.target.value)
+        }
+        sx={{ width: 350 }}
       />
 
       <TextField
         select
         label="Status"
         value={filter}
-        onChange={(event) => onFilter(event.target.value)}
-        sx={{
-          width: 180
-        }}
+        onChange={(e) =>
+          onFilter(e.target.value)
+        }
+        sx={{ width: 180 }}
       >
         <MenuItem value="All">All</MenuItem>
-        <MenuItem value="Approved">Approved</MenuItem>
-        <MenuItem value="Pending">Pending</MenuItem>
-        <MenuItem value="Rejected">Rejected</MenuItem>
+        <MenuItem value="Approved">
+          Approved
+        </MenuItem>
+        <MenuItem value="Pending">
+          Pending
+        </MenuItem>
+        <MenuItem value="Rejected">
+          Rejected
+        </MenuItem>
       </TextField>
 
       <Button
         variant="outlined"
-        startIcon={<FileDownloadIcon />}
         onClick={onExportCSV}
       >
         Export CSV
       </Button>
 
       <Button
-        variant="contained"
-        startIcon={<FileDownloadIcon />}
+        variant="outlined"
         onClick={onExportExcel}
       >
         Export Excel
+      </Button>
+
+      <Box sx={{ flexGrow: 1 }} />
+
+      <Button
+        variant="contained"
+        startIcon={<AddIcon />}
+        onClick={onNewRequest}
+      >
+        NEW REQUEST
       </Button>
     </Box>
   );

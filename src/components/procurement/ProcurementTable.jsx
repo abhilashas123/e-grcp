@@ -1,7 +1,6 @@
 import { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
-
 import {
   Paper,
   Table,
@@ -12,6 +11,8 @@ import {
   TablePagination,
   TableRow,
   TableSortLabel,
+  Box,
+  Button,
 } from "@mui/material";
 
 import procurementData from "../../mocks/procurementData";
@@ -34,19 +35,33 @@ const ProcurementTable = () => {
   const [rowsPerPage, setRowsPerPage] = useState(5);
 
   const filteredData = useMemo(() => {
-    let data = [...procurementData];
+
+    const localData =
+      JSON.parse(localStorage.getItem("procurements")) || [];
+
+    let data = [...procurementData, ...localData];
 
     if (filter !== "All") {
-      data = data.filter((item) => item.status === filter);
+      data = data.filter(
+        (item) => item.status === filter
+      );
     }
 
     if (search.trim()) {
       data = data.filter(
         (item) =>
-          item.id.toLowerCase().includes(search.toLowerCase()) ||
-          item.itemName.toLowerCase().includes(search.toLowerCase()) ||
-          item.department.toLowerCase().includes(search.toLowerCase()) ||
-          item.vendor.toLowerCase().includes(search.toLowerCase())
+          item.id
+            .toLowerCase()
+            .includes(search.toLowerCase()) ||
+          item.itemName
+            .toLowerCase()
+            .includes(search.toLowerCase()) ||
+          item.department
+            .toLowerCase()
+            .includes(search.toLowerCase()) ||
+          item.vendor
+            .toLowerCase()
+            .includes(search.toLowerCase())
       );
     }
 
@@ -63,6 +78,7 @@ const ProcurementTable = () => {
     });
 
     return data;
+
   }, [search, filter, order, orderBy]);
 
   const handleSort = (column) => {
@@ -96,19 +112,32 @@ const ProcurementTable = () => {
 
   return (
     <Paper sx={{ p: 3 }}>
-      <ProcurementToolbar
-        search={search}
-        onSearch={setSearch}
-        filter={filter}
-        onFilter={setFilter}
-        onExportCSV={handleExportCSV}
-        onExportExcel={handleExportExcel}
-      />
+
+      <Box
+        display="flex"
+        justifyContent="space-between"
+        alignItems="center"
+        mb={3}
+      >
+        
+        <ProcurementToolbar
+  search={search}
+  onSearch={setSearch}
+  filter={filter}
+  onFilter={setFilter}
+  onExportCSV={handleExportCSV}
+  onExportExcel={handleExportExcel}
+  onNewRequest={() => navigate("/procurement/new")}
+/>
+
+      </Box>
 
       <TableContainer>
         <Table>
+
           <TableHead>
             <TableRow>
+
               {[
                 "id",
                 "itemName",
@@ -130,12 +159,16 @@ const ProcurementTable = () => {
                   >
                     {column === "id" &&
                       "Request ID"}
+
                     {column === "itemName" &&
                       "Item"}
+
                     {column === "department" &&
                       "Department"}
+
                     {column === "vendor" &&
                       "Vendor"}
+
                     {column === "amount" &&
                       "Amount"}
                   </TableSortLabel>
@@ -143,10 +176,12 @@ const ProcurementTable = () => {
               ))}
 
               <TableCell>Status</TableCell>
+
             </TableRow>
           </TableHead>
 
           <TableBody>
+
             {filteredData
               .slice(
                 page * rowsPerPage,
@@ -154,18 +189,18 @@ const ProcurementTable = () => {
                   rowsPerPage
               )
               .map((item) => (
+
                 <TableRow
-                  key={item.id}
                   hover
-                  sx={{
-                    cursor: "pointer",
-                  }}
+                  key={item.id}
+                  sx={{ cursor: "pointer" }}
                   onClick={() =>
                     navigate(
                       `/procurement/${item.id}`
                     )
                   }
                 >
+
                   <TableCell>
                     {item.id}
                   </TableCell>
@@ -183,8 +218,7 @@ const ProcurementTable = () => {
                   </TableCell>
 
                   <TableCell>
-                    ₹
-                    {item.amount.toLocaleString()}
+                    ₹{item.amount.toLocaleString()}
                   </TableCell>
 
                   <TableCell>
@@ -192,9 +226,13 @@ const ProcurementTable = () => {
                       status={item.status}
                     />
                   </TableCell>
+
                 </TableRow>
+
               ))}
+
           </TableBody>
+
         </Table>
       </TableContainer>
 
@@ -209,6 +247,7 @@ const ProcurementTable = () => {
         }
         rowsPerPageOptions={[5, 10]}
       />
+
     </Paper>
   );
 };
